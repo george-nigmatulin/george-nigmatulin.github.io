@@ -17,7 +17,7 @@ Teaching
 
 Leadership
 
-* Aug 2026. Foundation Models and Open-Source in Finance (workshop co-organiser and moderator of its panel with Iain Dunning, Head of AI at Hudson River Trading, Stefan Zohren and Kang Li), BOLD Launch Festival, Rhodes House, Oxford. [[Festival]](https://eng.ox.ac.uk/news/british-open-ended-learning-and-discovery-lab-festival-launches)
+* Aug 2026. Foundation Models and Open-Source in Finance (workshop co-organiser and moderator of its panel), BOLD Launch Festival, Rhodes House, Oxford. [[Festival]](https://eng.ox.ac.uk/news/british-open-ended-learning-and-discovery-lab-festival-launches)
 
 * Aug 2026. Collective Intelligence (incl. Prediction Markets) and the Optimal Co-Scientist (workshop co-chair, with Yuhe Gao), BOLD Launch Festival, Rhodes House, Oxford. [[Festival]](https://eng.ox.ac.uk/news/british-open-ended-learning-and-discovery-lab-festival-launches)
 
